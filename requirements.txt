@@ -6,3 +6,9 @@ sqlalchemy
 mysql-connector-python
 openpyxl
 drawdata
+pycountry
+plotly
+hdbscan
+
+
+
