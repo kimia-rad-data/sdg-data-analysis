@@ -42,3 +42,5 @@ United Nations Sustainable Development Goal indicator data from the [UN SDG Data
 ## My Contribution
 
 This was a collaborative group project, and I also contributed to the shared group coding and analysis. My individual milestone ([`notebooks/SDG7-Individual-Milestone-Kimia.ipynb`](notebooks/SDG7-Individual-Milestone-Kimia.ipynb)) is entirely my own work: an SDG 7 (Affordable and Clean Energy) analysis using Python, pandas, SQLAlchemy, and MySQL, covering 5,350 area-year observations across 215 geographic areas. It found that global electricity access rose from 78.4% (2000) to 91.9% (2024) while clean cooking access rose from 47.0% to 75.0%, and that in Bangladesh in 2024 electricity access reached 99.5% against only 29.0% for clean cooking.
+
+Additional Python dependencies used in the notebooks: `openpyxl`, `mysql-connector-python`, and `drawdata`. The notebooks generate intermediate CSV files (e.g., `Goal7.csv`–`Goal12.csv`) from the downloaded Excel files in earlier cells, so run the notebooks in order from the top.
